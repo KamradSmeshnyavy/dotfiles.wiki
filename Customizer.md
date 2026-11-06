@@ -5,6 +5,11 @@
 One overlay for the whole look of Omarchy — `Super+Shift+T`. Everything has a live preview, every choice survives a
 reload, and the groups of other plugins appear on their own once those plugins are installed.
 
+The window is laid out like a Material 3 settings app: a navigation rail (Home + the groups below), a page with
+breadcrumbs, a title, search across every setting and the group's tabs, a live-preview card on top, and below it
+setting cards — switches, segmented buttons, sliders, colour swatches — or a gallery of tiles. Home shows what is in
+use right now and quick actions. It follows the theme, the glass / solid material and the DOT-MATRIX style.
+
 Repo: [omarchy-customizer](https://github.com/KamradSmeshnyavy/omarchy-customizer) (GPL-3.0).
 
 ![Customizer](https://raw.githubusercontent.com/KamradSmeshnyavy/omarchy-customizer/main/screenshots/desktop.webp)
@@ -26,13 +31,19 @@ Repo: [omarchy-customizer](https://github.com/KamradSmeshnyavy/omarchy-customize
 
 | Keys | |
 |---|---|
-| Tab / 1–6 | groups |
-| j k · l ⏎ · h | move · open · back |
-| / | search |
-| h l, − + | change a tweak · x — reset it · i — type a value |
-| p | play / show live (transitions, lock designs, picker) |
+| j k · h l | move · rail ⇄ page (in a gallery h l move between tiles) |
+| Tab / ⇧Tab · 0 · 1–6 | next / previous tab · Home · rail section |
+| ⏎ | apply · toggle · open |
+| h l, − + | change a setting · x — reset it · i — type a value |
+| / | search all settings (↑↓ pick a result in another section, ⏎ go there) |
+| v · z · n · J K | hide the preview · preview at full size · description over it · scroll the description |
+| f | favourite theme / wallpaper (Themes, Wallpaper) |
+| D | delete your own preset / style / bar skin / layout; in Wallpaper — your own wallpaper to the trash (asks in the window) |
+| p | play / show live (transitions, lock designs, picker); in Launcher — open it with the skin under the cursor, back to Customizer on close |
 | r | surprise me |
 | ? · q / Esc | all keys · close |
+
+Everything also works with the mouse: drag sliders, click switches, segments and tiles. Keys work in any keyboard layout (they follow the physical key, like in the US layout); typing in search stays as typed.
 
 Open it on a given group: `omarchy-shell shell toggle kamradsmeshnyavy.customizer '{"category":"windows"}'`.
 
